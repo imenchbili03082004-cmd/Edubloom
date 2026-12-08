@@ -1,0 +1,8 @@
+node_modules
+dist
+.env.local
+*.log
+target
+.idea
+.vscode
+hs_err_pid*
